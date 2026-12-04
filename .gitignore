@@ -1,0 +1,31 @@
+# Dependencies & build scratch (UI build-time only)
+node_modules/
+coverage/
+.nyc_output/
+scratch/
+.scratch/
+tmp/
+.tmp/
+plugin_data/
+
+# Temp & log files
+*.log
+*.tmp
+*~
+*.swp
+*.swo
+
+# Local env overrides
+.env
+.env.*
+
+# OS & editor metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/

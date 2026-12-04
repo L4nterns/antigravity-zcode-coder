@@ -1,0 +1,12 @@
+{
+  "name": "zcode-coder",
+  "displayName": "ZCode Coder",
+  "version": "1.0.0",
+  "description": "Plan, review, and verify in Antigravity while delegating code edits, refactors, and test fixes to ZCode across Windows, macOS, and Linux. Works with any coding model configured in ZCode (DeepSeek, GLM, Claude, OpenAI, or custom providers) and includes an interactive model switcher.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check ZCode health and show the coding models configured on this machine",
+    "Inspect uncommitted changes, plan any needed fixes, and delegate the edits to ZCode",
+    "Run the test suite, diagnose any failures, and delegate the fix to ZCode"
+  ]
+}

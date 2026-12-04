@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zcode": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/bin/zcode-mcp-server.js", "--data-dir=${PLUGIN_DATA}"]
+    }
+  }
+}
